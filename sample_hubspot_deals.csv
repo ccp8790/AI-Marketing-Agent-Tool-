@@ -1,0 +1,11 @@
+id,dealname,amount,dealstage,pipeline,closedate,createdate,hubspot_owner_id
+1,Website Redesign Project,15000,Proposal,Sales Pipeline,2024-02-15,2024-01-10,12345
+2,Mobile App Development,25000,Negotiation,Sales Pipeline,2024-03-01,2024-01-12,12346
+3,SEO Optimization Package,8500,Closed Won,Marketing Pipeline,2024-01-25,2024-01-05,12347
+4,Cloud Migration Service,45000,Discovery,Enterprise Pipeline,2024-04-01,2024-01-20,12345
+5,Digital Marketing Campaign,12000,Proposal,Marketing Pipeline,2024-02-28,2024-01-15,12348
+6,E-commerce Platform,35000,Negotiation,Sales Pipeline,2024-03-15,2024-01-18,12346
+7,Data Analytics Setup,18000,Closed Won,Tech Pipeline,2024-01-30,2024-01-08,12347
+8,Custom Software Solution,65000,Qualified,Enterprise Pipeline,2024-05-01,2024-01-25,12345
+9,Social Media Management,6000,Closed Won,Marketing Pipeline,2024-01-20,2024-01-02,12348
+10,IT Consulting Package,22000,Proposal,Consulting Pipeline,2024-03-10,2024-01-22,12346 
